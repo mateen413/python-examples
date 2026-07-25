@@ -1,0 +1,5 @@
+number = set()
+number.add(1)
+number.add(2)
+number.remove(2)
+print(number)
